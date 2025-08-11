@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Booking</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+    <h1>StayEase</h1>
+    <p>Primium Hotel Boking Platform</p>
+</header>
+
+<section class="search-section">
+      <div>
+        <label>Search City</label>
+        <input type="text" id="searchCity" placeholder="Enter city name...">
+      </div>
+      <div class="room-category">
+        <label>Room Category</label>
+        <select id="roomCategory">
+          <option value="all">All Categories</option>
+          <option value="standard">Standard</option>
+          <option value="deluxe">Deluxe</option>
+          <option value="suite">Suite</option>
+          <option value="Beach Resort">Beach Resort</option>
+          <option value="city view">City View</option>
+        </select>
+      </div>
+      <button id="searchBtn">Search Rooms</button>
+    </section>
+
+<div class="container">
+  
+  <!-- Hotel Cards Section -->                                                                                                                                                                            
+
+
+  <!--1st Card-->
+
+  <div class="hotel-list">
+    <div class="hotel-card">
+      <img src="York.jpeg" alt="Hotel 1">
+      <h3>Sea View Standerd</h3>
+      <p>Cox's Bazer</p>
+      <p>Price: $120</p>
+      <button onclick="addToCart('Sea View Standerd', 120)">Add to Cart</button>
+    </div>
+                                                                  
+    <!--2nd Card-->
+
+    <div class="hotel-card">
+      <img src="Oceanfront-Mid-Beach-Miami-Beach-Condos-For-Sale.png-1280x540.jpg" alt="Hotel 2">
+      <h3>Mountain Delux</h3>
+      <p>Bandarban</p>
+      <p>Price: $200</p>
+      <button onclick="addToCart('Mountain Delux', 90)">Add to Cart</button>
+    </div>
+
+    <!--3rd Card-->
+
+    <div class="hotel-card">
+      <img src="images (1).jpeg" alt="Hotel 3">
+      <h3>City Center Suit</h3>
+      <p>Dhaka</p>
+      <p>Price: $190</p>
+      <button onclick="addToCart('City Center Suit', 150)">Add to Cart</button>
+    </div>
+
+    <!--4th Card-->
+
+    <div class="hotel-card">
+      <img src="images.jpeg" alt="Hotel 4">
+      <h3>Beach Resort</h3>
+      <p>Cox's Bazer</p>
+      <p>Price: $190</p>
+      <button onclick="addToCart('Beach Resort', 150)">Add to Cart</button>
+    </div>
+
+    <!--5th Card-->
+
+    <div class="hotel-card">
+      <img src="download.jpeg" alt="Hotel 5">
+      <h3>City View</h3>
+      <p>Dhaka</p>
+      <p>Price: $190</p>
+      <button onclick="addToCart('City View', 150)">Add to Cart</button>
+    </div>
+    <!--6th Card-->
+
+    <div class="hotel-card">
+      <img src="DeluxeMountain-008.webp" alt="Hotel 6">
+      <h3>Beach Resort</h3>
+      <p>Shundarban</p>
+      <p>Price: $190</p>
+      <button onclick="addToCart('Beach Resort', 150)">Add to Cart</button>
+    </div>
+
+  </div>
+
+  <!-- Cart Sidebar -->
+
+
+  <div class="cart">
+    <h2>Cart</h2>
+    <ul id="cart-items"></ul>
+    <h3>Total: $<span id="total-price">0</span></h3>
+  </div>
+
+</div>
+<div>
+    <footer class="footer">
+     <i class="fa-brands fa-instagram"></i>
+     <i class="fa-brands fa-facebook"></i>
+     <i class="fa-brands fa-google"></i>
+    <p>&copy; 2025 StayEase. All rights reserved.</p>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
